@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jhon Jader Velásquez | Dirección Operativa y Financiera en Salud — RCM · Contratación y Tarifas · Auditoría y Cuentas Médicas</title>
+<meta name="description" content="Portafolio directivo de Jhon Jader Velásquez: Dirección Operativa y Financiera en Salud, Ciclo de Ingresos (RCM), Contratación y Tarifas, y Coordinación de Auditoría y Cuentas Médicas. +9 años en IPS y EPS.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+
+/* ============================================
+   PORTAFOLIO PROFESIONAL - JHON JADER VELÁSQUEZ
+   Paleta: azul noche + teal + dorado
+============================================ */
+:root{
+  --navy:#081426;
+  --navy-2:#0d1f3c;
+  --navy-3:#132a4f;
+  --teal:#17c3b2;
+  --teal-dark:#0fa79a;
+  --gold:#e8b14a;
+  --text:#eaf2ff;
+  --muted:#9db2d0;
+  --card:#0f2340;
+  --border:rgba(23,195,178,.18);
+  --radius:16px;
+  --shadow:0 18px 50px rgba(0,0,0,.45);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Inter',system-ui,-apple-system,sans-serif;
+  background:var(--navy);
+  color:var(--text);
+  line-height:1.6;
+  overflow-x:hidden;
+}
+::selection{background:var(--teal);color:#04121c}
+h1,h2,h3{font-family:'Sora',sans-serif;line-height:1.15}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+
+/* ---------- Navegación ---------- */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:1rem 6vw;
+  background:rgba(8,20,38,.75);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(255,255,255,.06);
+  transition:.3s;
+}
+.logo{font-family:'Sora',sans-serif;font-weight:700;font-size:1.15rem;letter-spacing:.5px}
+.logo span{color:var(--teal)}
+.nav-links{display:flex;gap:2rem;list-style:none}
+.nav-links a{font-size:.9rem;color:var(--muted);transition:.25s;position:relative}
+.nav-links a:hover{color:var(--teal)}
+.nav-links a::after{
+  content:'';position:absolute;left:0;bottom:-6px;height:2px;width:0;
+  background:var(--teal);transition:.25s;border-radius:2px;
+}
+.nav-links a:hover::after{width:100%}
+.nav-cta{
+  background:var(--teal);color:#04121c !important;font-weight:600;
+  padding:.55rem 1.2rem;border-radius:50px;font-size:.85rem !important;
+  transition:.25s !important;
+}
+.nav-cta:hover{background:var(--gold);transform:translateY(-2px)}
+.nav-cta::after{display:none}
+#hamburguesa{display:none;background:none;border:none;color:var(--text);font-size:1.6rem;cursor:pointer}
+
+/* ---------- HERO ---------- */
+.hero{
+  min-height:100vh;display:flex;align-items:center;
+  padding:8rem 6vw 4rem;position:relative;
+  background:
+    radial-gradient(900px 500px at 85% 15%,rgba(23,195,178,.14),transparent 60%),
+    radial-gradient(700px 500px at 10% 90%,rgba(232,177,74,.10),transparent 60%),
+    var(--navy);
+}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:3rem;align-items:center;width:100%;max-width:1250px;margin:0 auto}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(23,195,178,.12);border:1px solid var(--border);
+  color:var(--teal);font-size:.8rem;font-weight:600;letter-spacing:1px;
+  padding:.45rem 1rem;border-radius:50px;margin-bottom:1.4rem;text-transform:uppercase;
+}
+.eyebrow::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 10px var(--teal)}
+.hero h1{font-size:clamp(2.4rem,5.2vw,4rem);font-weight:800}
+.hero h1 .grad{
+  background:linear-gradient(90deg,var(--teal),#7fe3d9);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero .sub{
+  font-size:1.12rem;color:var(--muted);margin:1.2rem 0 2rem;max-width:620px;
+}
+.hero .sub strong{color:var(--text)}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.55rem;font-weight:600;font-size:.95rem;
+  padding:.85rem 1.7rem;border-radius:50px;transition:.25s;cursor:pointer;border:none;
+}
+.btn-primario{background:var(--teal);color:#04121c;box-shadow:0 8px 25px rgba(23,195,178,.35)}
+.btn-primario:hover{background:var(--gold);transform:translateY(-3px)}
+.btn-secundario{background:transparent;color:var(--text);border:1.5px solid rgba(255,255,255,.25)}
+.btn-secundario:hover{border-color:var(--teal);color:var(--teal);transform:translateY(-3px)}
+.hero-contact{display:flex;gap:1.4rem;flex-wrap:wrap;margin-top:2.2rem;color:var(--muted);font-size:.88rem}
+.hero-contact a{display:inline-flex;align-items:center;gap:.45rem;transition:.25s}
+.hero-contact a:hover{color:var(--teal)}
+.hero-contact svg{width:16px;height:16px;fill:currentColor}
+
+/* Tarjeta perfil (columna derecha) */
+.tarjeta-perfil{
+  background:linear-gradient(160deg,var(--navy-3),var(--card));
+  border:1px solid var(--border);border-radius:24px;
+  padding:2.2rem 1.8rem;box-shadow:var(--shadow);position:relative;overflow:hidden;
+}
+.tarjeta-perfil::before{
+  content:'';position:absolute;top:-60px;right:-60px;width:180px;height:180px;
+  border-radius:50%;background:radial-gradient(circle,rgba(23,195,178,.25),transparent 70%);
+}
+.iniciales{
+  width:86px;height:86px;border-radius:24px;margin-bottom:1.2rem;
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Sora',sans-serif;font-size:1.7rem;font-weight:800;
+  background:linear-gradient(135deg,var(--teal),#0a8f85);color:#04121c;
+}
+.tarjeta-perfil h3{font-size:1.25rem;margin-bottom:.2rem}
+.tarjeta-perfil .rol{color:var(--teal);font-size:.85rem;font-weight:600;margin-bottom:1.2rem}
+.mini-stats{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;margin-top:1.4rem}
+.mini-stat{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:.8rem;text-align:center}
+.mini-stat b{display:block;font-family:'Sora',sans-serif;font-size:1.25rem;color:var(--gold)}
+.mini-stat small{color:var(--muted);font-size:.72rem;line-height:1.3;display:block;margin-top:.15rem}
+
+/* ---------- Secciones ---------- */
+section{padding:6rem 6vw;position:relative}
+.contenedor{max-width:1250px;margin:0 auto}
+.encabezado-seccion{margin-bottom:3.2rem;text-align:center}
+.encabezado-seccion .tag{
+  color:var(--teal);font-size:.8rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;
+}
+.encabezado-seccion h2{font-size:clamp(1.8rem,3.4vw,2.6rem);margin-top:.5rem}
+.encabezado-seccion p{color:var(--muted);max-width:640px;margin:1rem auto 0}
+
+/* ---------- LOGROS ---------- */
+#logros{background:var(--navy-2)}
+.grid-logros{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.logro{
+  background:linear-gradient(165deg,var(--card),rgba(15,35,64,.55));
+  border:1px solid var(--border);border-radius:var(--radius);
+  padding:1.8rem 1.5rem;transition:.3s;position:relative;overflow:hidden;
+}
+.logro::after{
+  content:'';position:absolute;left:0;top:0;height:4px;width:0;
+  background:linear-gradient(90deg,var(--teal),var(--gold));transition:.4s;
+}
+.logro:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
+.logro:hover::after{width:100%}
+.logro .numero{font-family:'Sora',sans-serif;font-size:2rem;font-weight:800;color:var(--gold)}
+.logro .numero .sufijo{font-size:1.2rem;color:var(--teal)}
+.logro h3{font-size:1rem;margin:.6rem 0 .4rem}
+.logro p{color:var(--muted);font-size:.85rem}
+
+/* ---------- EXPERIENCIA ---------- */
+.timeline{position:relative;max-width:900px;margin:0 auto;padding-left:2.4rem}
+.timeline::before{
+  content:'';position:absolute;left:10px;top:8px;bottom:8px;width:2px;
+  background:linear-gradient(180deg,var(--teal),rgba(23,195,178,.08));
+}
+.item-timeline{position:relative;padding-bottom:2.6rem}
+.item-timeline:last-child{padding-bottom:0}
+.item-timeline::before{
+  content:'';position:absolute;left:-2.4rem;top:6px;width:18px;height:18px;border-radius:50%;
+  background:var(--navy);border:3px solid var(--teal);box-shadow:0 0 0 5px rgba(23,195,178,.12);
+}
+.tarjeta-exp{
+  background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+  padding:1.7rem 1.8rem;transition:.3s;
+}
+.tarjeta-exp:hover{border-color:rgba(23,195,178,.45);transform:translateX(6px)}
+.exp-top{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;flex-wrap:wrap;margin-bottom:.8rem}
+.tarjeta-exp h3{font-size:1.1rem}
+.tarjeta-exp .empresa{color:var(--teal);font-weight:600;font-size:.92rem;margin-top:.15rem}
+.periodo{
+  background:rgba(232,177,74,.12);color:var(--gold);font-size:.78rem;font-weight:600;
+  padding:.35rem .9rem;border-radius:50px;white-space:nowrap;
+}
+.tarjeta-exp ul{list-style:none;margin-top:.9rem}
+.tarjeta-exp ul li{
+  color:var(--muted);font-size:.92rem;padding-left:1.3rem;position:relative;margin-bottom:.5rem;
+}
+.tarjeta-exp ul li::before{
+  content:'';position:absolute;left:0;top:.55em;width:7px;height:7px;border-radius:2px;
+  background:var(--teal);transform:rotate(45deg);
+}
+
+/* ---------- EDUCACIÓN ---------- */
+#educacion{background:var(--navy-2)}
+.grid-educacion{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.tarjeta-edu{
+  background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+  padding:1.6rem;transition:.3s;
+}
+.tarjeta-edu:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.tarjeta-edu .icono{
+  width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;
+  background:rgba(23,195,178,.12);color:var(--teal);margin-bottom:1rem;font-size:1.3rem;
+}
+.tarjeta-edu h3{font-size:1rem;margin-bottom:.3rem}
+.tarjeta-edu .inst{color:var(--teal);font-size:.85rem;font-weight:600}
+.tarjeta-edu .fecha{color:var(--muted);font-size:.8rem;margin-top:.5rem;display:block}
+.cert-list{margin-top:1rem;display:flex;flex-wrap:wrap;gap:.5rem}
+.cert-list span{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);
+  font-size:.75rem;color:var(--muted);padding:.3rem .8rem;border-radius:50px;
+}
+
+/* ---------- COMPETENCIAS ---------- */
+.grid-comp{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.tarjeta-comp{
+  background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:1.7rem;
+}
+.tarjeta-comp h3{display:flex;align-items:center;gap:.7rem;font-size:1.05rem;margin-bottom:1.1rem}
+.tarjeta-comp h3 .punto{width:10px;height:10px;border-radius:50%;background:var(--teal);box-shadow:0 0 8px var(--teal)}
+.tags{display:flex;flex-wrap:wrap;gap:.55rem}
+.tags span{
+  background:rgba(23,195,178,.10);border:1px solid var(--border);color:var(--text);
+  font-size:.82rem;padding:.42rem .95rem;border-radius:50px;transition:.2s;
+}
+.tags span:hover{background:var(--teal);color:#04121c}
+
+/* ---------- CONTACTO ---------- */
+#contacto{
+  background:
+    radial-gradient(700px 400px at 50% 0%,rgba(23,195,178,.12),transparent 65%),
+    var(--navy-2);
+}
+.caja-contacto{
+  max-width:760px;margin:0 auto;text-align:center;
+  background:linear-gradient(160deg,var(--navy-3),var(--card));
+  border:1px solid var(--border);border-radius:28px;padding:3.4rem 2.4rem;box-shadow:var(--shadow);
+}
+.caja-contacto h2{font-size:clamp(1.6rem,3vw,2.3rem);margin-bottom:1rem}
+.caja-contacto p{color:var(--muted);margin-bottom:2rem;max-width:520px;margin-left:auto;margin-right:auto}
+.contacto-links{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap}
+.contacto-links a{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.9rem;font-weight:600;
+  padding:.75rem 1.4rem;border-radius:50px;border:1.5px solid rgba(255,255,255,.18);transition:.25s;
+}
+.contacto-links a:hover{border-color:var(--teal);color:var(--teal);transform:translateY(-3px)}
+
+footer{
+  text-align:center;padding:2rem;color:var(--muted);font-size:.82rem;
+  border-top:1px solid rgba(255,255,255,.06);
+}
+
+/* ---------- Animaciones scroll ---------- */
+.reveal{opacity:0;transform:translateY(35px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+
+/* ---------- Responsive ---------- */
+@media(max-width:980px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-logros{grid-template-columns:repeat(2,1fr)}
+  .grid-educacion{grid-template-columns:1fr}
+  .grid-comp{grid-template-columns:1fr}
+}
+@media(max-width:720px){
+  .nav-links{
+    position:fixed;top:64px;right:0;flex-direction:column;background:var(--navy-2);
+    padding:1.5rem 2rem;border-radius:0 0 0 20px;transform:translateX(120%);transition:.35s;
+    border:1px solid var(--border);border-right:none;
+  }
+  .nav-links.abierto{transform:none}
+  #hamburguesa{display:block}
+  .grid-logros{grid-template-columns:1fr}
+  section{padding:4rem 6vw}
+}
+
+.tarjeta-comp p{color:var(--muted);font-size:.9rem;margin-top:-.4rem;margin-bottom:1rem}
+
+</style>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230d1f3c'/><text x='50' y='66' font-size='44' font-family='sans-serif' font-weight='bold' fill='%2317c3b2' text-anchor='middle'>JV</text></svg>">
+</head>
+<body>
+
+<!-- ============ NAVEGACIÓN ============ -->
+<nav id="navbar">
+  <a class="logo" href="#inicio">Jhon Jader<span>.</span>Velásquez</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#perfil">Perfil</a></li>
+    <li><a href="#pilares">Pilares</a></li>
+    <li><a href="#logros">Logros</a></li>
+    <li><a href="#experiencia">Experiencia</a></li>
+    <li><a href="#educacion">Educación</a></li>
+    <li><a class="nav-cta" href="#contacto">Contáctame</a></li>
+  </ul>
+  <button id="hamburguesa" aria-label="Menú">☰</button>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="inicio">
+  <div class="hero-grid">
+    <div>
+      <span class="eyebrow">Perfil directivo en Salud · RCM · Contratación · Auditoría</span>
+      <h1>Dirección <span class="grad">Operativa y Financiera</span> en Salud</h1>
+      <p class="sub">
+        Líder en <strong>Ciclo de Ingresos (RCM)</strong>, <strong>Contratación y Tarifas</strong> y
+        <strong>Coordinación de Auditoría y Cuentas Médicas</strong>. MBA + Maestría en Project Management,
+        con <strong>+9 años</strong> articulando la operación asistencial y financiera de IPS y EPS de mediana
+        y alta complejidad para proteger el margen, optimizar el flujo de caja y asegurar el cumplimiento normativo.
+      </p>
+      <div class="hero-btns">
+        <a class="btn btn-primario" href="#pilares">Mi propuesta de valor</a>
+        <a class="btn btn-secundario" href="CV_Jhon_Jader_Velasquez_RCM_MBA_V2027.pdf" download>Descargar CV (PDF)</a>
+      </div>
+      <div class="hero-contact">
+        <a href="mailto:jadervelasquez42@gmail.com">jadervelasquez42@gmail.com</a>
+        <a href="tel:+573173890879">+57 317 389 0879</a>
+        <a href="https://linkedin.com/in/jhonjadervelasquez" target="_blank" rel="noopener">LinkedIn</a>
+        <span>Cali, Valle del Cauca, Colombia</span>
+      </div>
+    </div>
+
+    <aside class="tarjeta-perfil reveal">
+      <div class="iniciales">JV</div>
+      <h3>Jhon Jader Velásquez</h3>
+      <p class="rol">Dirección Operativa y Financiera en Salud · RCM · Contratación y Tarifas · Coordinación de Auditoría</p>
+      <p style="color:var(--muted);font-size:.88rem">
+        Enfoque dual <strong style="color:var(--text)">IPS – Asegurador</strong>: gobierno del ciclo de ingresos,
+        dirección de equipos de auditoría y facturación, ingeniería tarifaria y gestión del riesgo contractual
+        para sostener la sostenibilidad financiera de la institución.
+      </p>
+      <div class="mini-stats">
+        <div class="mini-stat"><b>+9</b><small>años liderando procesos</small></div>
+        <div class="mini-stat"><b>+10.000</b><small>códigos CUPS gestionados</small></div>
+        <div class="mini-stat"><b>$3.000M</b><small>COP recuperados ante ADRES</small></div>
+        <div class="mini-stat"><b>45%</b><small>menos pérdidas por glosas</small></div>
+      </div>
+    </aside>
+  </div>
+</header>
+
+<!-- ============ PERFIL ============ -->
+<section id="perfil">
+  <div class="contenedor">
+    <div class="encabezado-seccion reveal">
+      <span class="tag">Perfil ejecutivo</span>
+      <h2>De la operación al directorio: gestión financiera del ciclo de ingresos</h2>
+    </div>
+    <div style="max-width:900px;margin:0 auto;color:var(--muted);font-size:1.02rem" class="reveal">
+      <p style="margin-bottom:1.1rem">
+        Administrador de Empresas con <strong style="color:var(--text)">MBA en Administración y Dirección de Empresas</strong>,
+        Maestría en Project Management y Especialización en Innovación y Gestión de Proyectos
+        (ENEB – Universidad Isabel I). He construido mi trayectorio desde la auditoría técnica de cuentas médicas
+        hacia la <strong style="color:var(--text)">coordinación operativa y la dirección financiera del ciclo de ingresos</strong>,
+        integrando contratación, tarifas, auditoría, facturación y recaudo en un solo sistema de gobierno del RCM.
+      </p>
+      <p>
+        Domino la regulación del sistema colombiano —<strong style="color:var(--text)">SGSSS, ADRES, SOAT, CAC,
+        CNPMDM y Resolución 2706 (UVB)</strong>— y combino análisis financiero, tableros gerenciales y automatización
+        (Power BI, VBA, Java/SQLite) para cargos de <strong style="color:var(--text)">Dirección, Jefatura o Coordinación
+        en RCM, Cuentas Médicas, Contratación y Tarifas o Gestión Financiera en Salud</strong>.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PILARES DE GESTIÓN ============ -->
+<section id="pilares" style="background:var(--navy-2)">
+  <div class="contenedor">
+    <div class="encabezado-seccion reveal">
+      <span class="tag">Propuesta de valor</span>
+      <h2>Cuatro pilares para dirigir el resultado financiero de su institución</h2>
+      <p>Cada pilar representa un frente de gestión que asumo con visión directiva, indicadores y resultados medibles.</p>
+    </div>
+    <div class="grid-comp">
+      <article class="tarjeta-comp reveal">
+        <h3><span class="punto"></span>① Dirección Operativa y Financiera</h3>
+        <p>Gobierno integral del ciclo de ingresos: tableros de mando gerencial, seguimiento a margen operativo y flujo de caja, y toma de decisiones financieras con KPIs en tiempo real.</p>
+        <div class="tags">
+          <span>Planeación estratégica financiera</span><span>Tableros gerenciales Power BI</span>
+          <span>Margen operativo y flujo de caja</span><span>Gobernanza del RCM</span><span>ISO 9001</span>
+        </div>
+      </article>
+      <article class="tarjeta-comp reveal">
+        <h3><span class="punto"></span>② Ciclo de Ingresos (RCM)</h3>
+        <p>Administración end-to-end del ingreso: desde la admisión y la auditoría concurrente hasta la radicación, el recaudo y la recuperación de cartera ante pagadores y ADRES.</p>
+        <div class="tags">
+          <span>Facturación y radicación 100% efectiva</span><span>Control concurrente</span>
+          <span>Gestión de glosas y devoluciones</span><span>ADRES · SOAT · CAC</span><span>Recaudo y cartera</span>
+        </div>
+      </article>
+      <article class="tarjeta-comp reveal">
+        <h3><span class="punto"></span>③ Contratación y Tarifas</h3>
+        <p>Ingeniería tarifaria y gestión del riesgo contractual: portafolios tarifarios bajo normativa UVB, desglose quirúrgico y negociación de SLAs que protegen el precio del servicio.</p>
+        <div class="tags">
+          <span>Portafolio Maestro +10.000 CUPS</span><span>UVB — Resolución 2706 de 2025</span>
+          <span>Riesgo contractual y SLA</span><span>Homologación HIS</span><span>Negociación IPS–EPS</span>
+        </div>
+      </article>
+      <article class="tarjeta-comp reveal">
+        <h3><span class="punto"></span>④ Coordinación de Auditoría y Cuentas Médicas</h3>
+        <p>Dirección de equipos de auditoría y facturación: preauditoría, blindaje preventivo en alto costo (PMF/CNPMDM) y conciliaciones técnicas y financieras con la red prestadora.</p>
+        <div class="tags">
+          <span>Liderazgo de equipos auditoría</span><span>Blindaje preventivo oncológico</span>
+          <span>Conciliaciones con aseguradores</span><span>CNPMDM / PMF</span><span>Reducción de glosas −45%</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LOGROS ============ -->
+<section id="logros">
+  <div class="contenedor">
+    <div class="encabezado-seccion reveal">
+      <span class="tag">Impacto en resultados</span>
+      <h2>Logros con lenguaje financiero</h2>
+      <p>Resultados medibles que se traducen directamente en sostenibilidad y rentabilidad de la institución.</p>
+    </div>
+    <div class="grid-logros">
+      <article class="logro reveal">
+        <div class="numero">$<span class="contador" data-meta="3000">0</span><span class="sufijo">M COP</span></div>
+        <h3>Recuperación ante ADRES y pagadores</h3>
+        <p>Dirección del proceso nacional de reclamaciones con control concurrente y trazabilidad documental, devolviendo capital al flujo de caja de la institución.</p>
+      </article>
+      <article class="logro reveal">
+        <div class="numero">$1.089,6<span class="sufijo">M COP</span></div>
+        <h3>Blindaje preventivo en alto costo</h3>
+        <p>Sistema de auditoría preventiva y liquidación fraccionada PMF/CNPMDM (aplicativo Java/SQLite + Power BI): 203 medicamentos validados en su primer mes de operación.</p>
+      </article>
+      <article class="logro reveal">
+        <div class="numero"><span class="contador" data-meta="10000">0</span><span class="sufijo">+ CUPS</span></div>
+        <h3>Portafolio Tarifario Maestro UVB</h3>
+        <p>Ingeniería tarifaria bajo Resolución 2706 de 2025 con desglose quirúrgico y homologación HIS, respaldada por la Política Institucional de Riesgo Contractual.</p>
+      </article>
+      <article class="logro reveal">
+        <div class="numero"><span class="contador" data-meta="45">0</span><span class="sufijo">%</span></div>
+        <h3>Reducción de glosas y devoluciones</h3>
+        <p>Modelos de preauditoría y tableros gerenciales que elevaron la radicación a 100% de efectividad y protegieron el margen operativo.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCIA ============ -->
+<section id="experiencia">
+  <div class="contenedor">
+    <div class="encabezado-seccion reveal">
+      <span class="tag">Trayectoria</span>
+      <h2>Experiencia: de la auditoría técnica a la dirección del ciclo de ingresos</h2>
+      <p>Una ruta ascendente construida sobre resultados, liderazgo de equipos y visión financiera del negocio asegurador y prestador.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="item-timeline reveal">
+        <article class="tarjeta-exp">
+          <div class="exp-top">
+            <div>
+              <h3>Profesional de Auditoría Nacional — RCM, Tarifas y Riesgo Contractual</h3>
+              <p class="empresa">INOOS SAS · Colombia</p>
+            </div>
+            <span class="periodo">Marzo 2026 – Actualidad</span>
+          </div>
+          <ul>
+            <li><strong style="color:var(--text)">Dirección técnico-financiera del área de Contratación:</strong> diseño del Portafolio Tarifario Maestro (+10.000 CUPS bajo Res. 2706 UVB) con automatización del desglose quirúrgico (honorarios médicos, ayudantía, derechos de sala y materiales) y homologación al HIS para negociaciones con pagadores.</li>
+            <li>Estructuración de la Política Institucional de Gestión del Riesgo Contractual y Protección del Ciclo de Ingresos (RCM), estandarizando cláusulas financieras y acuerdos de nivel de servicio (SLA) con pagadores y red de IPS.</li>
+            <li>Diseño e implementación de un aplicativo autónomo (Java/SQLite) y tableros en Power BI para auditoría preventiva y liquidación fraccionada (PMF/CNPMDM) en medicamentos oncológicos: <strong style="color:var(--gold)">$1.089,6 millones COP en blindaje preventivo en su primer mes</strong>.</li>
+            <li>Dirección de la auditoría nacional de cuentas médicas y las mesas de conciliación técnica y financiera con aseguradores, destrabando cartera de alta complejidad.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="item-timeline reveal">
+        <article class="tarjeta-exp">
+          <div class="exp-top">
+            <div>
+              <h3>Analista Nacional de Auditoría</h3>
+              <p class="empresa">Christus Sinergia Salud — Clínica Palma Real</p>
+            </div>
+            <span class="periodo">Diciembre 2023 – Enero 2026</span>
+          </div>
+          <ul>
+            <li>Liderazgo operativo del proceso nacional de reclamaciones ante ADRES con cumplimiento normativo y trazabilidad documental; contribución a una recuperación <strong style="color:var(--gold)">superior a $3.000 millones COP</strong> — capital directo al flujo de caja institucional.</li>
+            <li><strong style="color:var(--text)">Supervisión y coordinación de equipos operativos de auditoría y facturación</strong>, alineando jefaturas asistenciales y administrativas en la optimización de admisiones, control concurrente y radicación.</li>
+            <li>Reducción de hasta <strong style="color:var(--gold)">45% en glosas y devoluciones</strong> y 100% de efectividad en radicación mediante metodologías de preauditoría — protección directa del margen operativo.</li>
+            <li>Construcción de informes gerenciales e indicadores de gestión (KPI) para la toma de decisiones financieras y operativas de la alta dirección.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="item-timeline reveal">
+        <article class="tarjeta-exp">
+          <div class="exp-top">
+            <div>
+              <h3>Analista de Auditoría Médica</h3>
+              <p class="empresa">EPS S.O.S · Cali</p>
+            </div>
+            <span class="periodo">Marzo 2019 – Noviembre 2023</span>
+          </div>
+          <ul>
+            <li>Gestión y coordinación de la auditoría de cuentas médicas, objeciones y conciliaciones con la red prestadora de IPS, fortaleciendo el control administrativo y el cumplimiento contractual desde la perspectiva del asegurador.</li>
+            <li>Control de la cartera derivada de auditoría, diseño de planes de mejora en facturación y seguimiento a indicadores y riesgos operativos — la base de mi visión dual del ciclo de ingresos.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="item-timeline reveal">
+        <article class="tarjeta-exp">
+          <div class="exp-top">
+            <div>
+              <h3>Auditor de Cuentas Médicas</h3>
+              <p class="empresa">Cosmitet Ltda. · Cali</p>
+            </div>
+            <span class="periodo">Febrero 2018 – Marzo 2019</span>
+          </div>
+          <ul>
+            <li>Ejecución de preauditoría administrativa y asistencial previo a la radicación y participación en mesas de conciliación con pagadores, disminuyendo rechazos y mejorando los tiempos de pago.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCACIÓN ============ -->
+<section id="educacion">
+  <div class="contenedor">
+    <div class="encabezado-seccion reveal">
+      <span class="tag">Formación directiva</span>
+      <h2>Educación y certificaciones</h2>
+    </div>
+    <div class="grid-educacion">
+      <article class="tarjeta-edu reveal">
+        <div class="icono">🎓</div>
+        <h3>MBA en Administración y Dirección de Empresas + Maestría en Project Management</h3>
+        <p class="inst">ENEB – Escuela de Negocios Europea de Barcelona · Universidad Isabel I de Castilla</p>
+        <span class="fecha">Noviembre 2026</span>
+      </article>
+      <article class="tarjeta-edu reveal">
+        <div class="icono">📘</div>
+        <h3>Diploma de Especialización en Innovación y Gestión de Proyectos</h3>
+        <p class="inst">ENEB – Escuela de Negocios Europea de Barcelona · Universidad Isabel I de Castilla</p>
+        <span class="fecha">Noviembre 2026</span>
+      </article>
+      <article class="tarjeta-edu reveal">
+        <div class="icono">🏛️</div>
+        <h3>Administrador de Empresas</h3>
+        <p class="inst">Universidad Nacional Abierta y a Distancia (UNAD)</p>
+        <span class="fecha">Diciembre 2017</span>
+      </article>
+    </div>
+
+    <div class="tarjeta-edu reveal" style="max-width:900px;margin:1.6rem auto 0">
+      <div class="icono">📜</div>
+      <h3>Formación complementaria y certificaciones</h3>
+      <div class="cert-list">
+        <span>Diplomado en Gerencia de Servicios de Salud — Politécnico de Colombia</span>
+        <span>Diplomado en Alta Gerencia — Politécnico de Colombia</span>
+        <span>Auditor Interno en Sistemas Integrados de Gestión HSEQ (ISO 9001, 14001, 45001) — EIDEC</span>
+        <span>Gestión de Proyectos y Equipos — Santander Open Academy</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMPETENCIAS ============ -->
+<section id="competencias" style="background:var(--navy-2)">
+  <div class="contenedor">
+    <div class="encabezado-seccion reveal">
+      <span class="tag">Habilidades directivas</span>
+      <h2>Competencias para dirigir el ciclo de ingresos</h2>
+    </div>
+    <div class="grid-comp">
+      <article class="tarjeta-comp reveal">
+        <h3><span class="punto"></span>Dirección Operativa y Financiera</h3>
+        <div class="tags">
+          <span>Planeación estratégica financiera</span><span>Gobernanza del RCM</span>
+          <span>Margen operativo y flujo de caja</span><span>Tableros de mando gerencial</span>
+          <span>Mejora continua (PHVA)</span><span>Sistemas de gestión ISO 9001</span>
+        </div>
+      </article>
+      <article class="tarjeta-comp reveal">
+        <h3><span class="punto"></span>Ciclo de Ingresos (RCM)</h3>
+        <div class="tags">
+          <span>Facturación y radicación</span><span>Auditoría y control concurrente</span>
+          <span>Preauditoría</span><span>Gestión de glosas y cartera</span>
+          <span>ADRES</span><span>SOAT</span><span>CAC</span><span>CNPMDM / PMF</span>
+        </div>
+      </article>
+      <article class="tarjeta-comp reveal">
+        <h3><span class="punto"></span>Contratación y Modelación Tarifaria</h3>
+        <div class="tags">
+          <span>Negociación de contratos y SLA (IPS–EPS)</span><span>Portafolios tarifarios (+10.000 CUPS)</span>
+          <span>Normativa UVB — Resolución 2706 de 2025</span><span>Desglose quirúrgico</span><span>Homologación HIS</span>
+        </div>
+      </article>
+      <article class="tarjeta-comp reveal">
+        <h3><span class="punto"></span>Coordinación de Auditoría y Cuentas Médicas</h3>
+        <div class="tags">
+          <span>Dirección de equipos de auditoría y facturación</span><span>Blindaje preventivo PMF/CNPMDM</span>
+          <span>Conciliaciones con red prestadora</span><span>Objeciones y respuestas a glosas</span>
+        </div>
+      </article>
+      <article class="tarjeta-comp reveal">
+        <h3><span class="punto"></span>Liderazgo y Stakeholders</h3>
+        <div class="tags">
+          <span>Liderazgo de equipos multidisciplinarios</span><span>Gestión de stakeholders: pagadores, ADRES, red IPS</span>
+          <span>Comunicación con alta dirección</span><span>Mesas técnicas y de negociación</span>
+        </div>
+      </article>
+      <article class="tarjeta-comp reveal">
+        <h3><span class="punto"></span>Analítica y Automatización</h3>
+        <div class="tags">
+          <span>Power BI</span><span>Excel avanzado</span><span>Automatización con VBA</span>
+          <span>Bases de datos SQLite / Java</span><span>Diseño de KPI e informes gerenciales</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<section id="contacto">
+  <div class="contenedor">
+    <div class="caja-contacto reveal">
+      <span class="tag" style="color:var(--teal);font-size:.8rem;font-weight:700;letter-spacing:2px;text-transform:uppercase">Trabajemos juntos</span>
+      <h2 style="margin-top:.6rem">¿Necesita dirigir el ciclo de ingresos de su institución?</h2>
+      <p>Disponible para cargos de <strong style="color:var(--text)">Dirección, Jefatura o Coordinación</strong> en Dirección Operativa y Financiera en Salud, Ciclo de Ingresos (RCM), Contratación y Tarifas, y Coordinación de Auditoría y Cuentas Médicas.</p>
+      <div class="contacto-links">
+        <a href="mailto:jadervelasquez42@gmail.com">jadervelasquez42@gmail.com</a>
+        <a href="tel:+573173890879">+57 317 389 0879</a>
+        <a href="https://linkedin.com/in/jhonjadervelasquez" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="CV_Jhon_Jader_Velasquez_RCM_MBA_V2027.pdf" download>Descargar CV</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Jhon Jader Velásquez · Dirección Operativa y Financiera en Salud · RCM · Contratación y Tarifas · Coordinación de Auditoría y Cuentas Médicas</p>
+</footer>
+
+<script>
+
+// ============ Navegación móvil ============
+const hamburguesa = document.getElementById('hamburguesa');
+const navLinks = document.getElementById('navLinks');
+hamburguesa.addEventListener('click', () => navLinks.classList.toggle('abierto'));
+navLinks.querySelectorAll('a').forEach(a =>
+  a.addEventListener('click', () => navLinks.classList.remove('abierto'))
+);
+
+// ============ Animación al hacer scroll ============
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// ============ Contadores animados ============
+const contadorObs = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    const el = entry.target;
+    contadorObs.unobserve(el);
+    const meta = parseInt(el.dataset.meta, 10);
+    const duracion = 1600;
+    const inicio = performance.now();
+    const formato = n => n.toLocaleString('es-CO');
+    function tick(ahora) {
+      const p = Math.min((ahora - inicio) / duracion, 1);
+      const suavizado = 1 - Math.pow(1 - p, 3); // easeOutCubic
+      el.textContent = formato(Math.round(meta * suavizado));
+      if (p < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  });
+}, { threshold: 0.6 });
+document.querySelectorAll('.contador').forEach(el => contadorObs.observe(el));
+
+// ============ Sombra del navbar al hacer scroll ============
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.style.boxShadow = window.scrollY > 30 ? '0 8px 30px rgba(0,0,0,.4)' : 'none';
+});
+
+</script>
+</body>
+</html>
